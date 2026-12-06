@@ -7899,7 +7899,7 @@ The NFIP's public data also gave me a real, messy portfolio to practice the fund
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Step-1:-Load-Data">Step 1: Load Data<a class="anchor-link" href="#Step-1:-Load-Data">¶</a></h3><p>The data comes from FEMA's OpenFEMA pages: the <a href="https://www.fema.gov/openfema-data-page/nfip-redacted-claims-v3">claims data</a> (about 2.7M records as of November 4, 2026) and the <a href="https://www.fema.gov/openfema-data-page/nfip-redacted-policies-v3">policy data</a> (about 70M records). At a <a href="https://www.fema.gov/about/openfema/api">maximum batch size of 10K</a>, loading it via API takes too long. Download the full Parquet file from each page and save them as:</p>
+<h3 id="Step-1:-Load-Data">Step 1: Load Data<a class="anchor-link" href="#Step-1:-Load-Data">¶</a></h3><p>The data comes from FEMA's OpenFEMA pages: the <a href="https://www.fema.gov/openfema-data-page/nfip-redacted-claims-v3">claims data</a> (about 2.7M records as of November 4, 2026) and the <a href="https://www.fema.gov/openfema-data-page/nfip-redacted-policies-v3">policy data</a> (more than 74M records). At a <a href="https://www.fema.gov/about/openfema/api">maximum batch size of 10K</a>, loading it via API takes too long. Download the full Parquet file from each page and save them as:</p>
 <ul>
 <li><code>data/raw/NfipClaimsV3.parquet</code></li>
 <li><code>data/raw/NfipPoliciesV3.parquet</code></li>
@@ -9599,7 +9599,7 @@ FEMA listed 2,725,989 claims and 74,739,461 policies on November 4, 2026.
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="3a.-Flood-zone-ratings">3a. Flood zone ratings<a class="anchor-link" href="#3a.-Flood-zone-ratings">¶</a></h4><ul>
+<h4 id="3a.-Flood-Zone-Ratings">3a. Flood Zone Ratings<a class="anchor-link" href="#3a.-Flood-Zone-Ratings">¶</a></h4><ul>
 <li><code>flood_zone_family</code>: the zone's letter family (A, V, X, C, B, D)</li>
 <li><code>flood_zone_group</code>: the broad risk tier (high, moderate/minimal, undetermined)</li>
 </ul>
